@@ -63,7 +63,12 @@
     if (n >= 2 && rows[n - 1].date === t.asof) {
       var chg = (rows[n - 1].close / rows[n - 2].close - 1) * 100;
       var c = $("tc-chg");
-      c.textContent = pct(chg);
+      c.textContent = "";
+      var lb = document.createElement("span");
+      lb.className = "tc-chg-l";
+      lb.textContent = "전일 대비";
+      c.appendChild(lb);
+      c.appendChild(document.createTextNode(pct(chg)));
       c.className = "tc-chg " + (chg >= 0 ? "up" : "down");
     }
 
