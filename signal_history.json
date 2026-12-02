@@ -1197,5 +1197,16 @@
     "hold_days": null,
     "note": "현금 보유 중 (관망)",
     "published_at": "2026-12-02T06:42:58+09:00"
+  },
+  {
+    "date": "2026-12-02",
+    "action": "NEW_BUY",
+    "close": 52.27000045776367,
+    "entry_date": null,
+    "entry_price": null,
+    "pnl_pct": null,
+    "hold_days": null,
+    "note": "신규 매수 신호 발생",
+    "published_at": "2026-12-03T07:46:24+09:00"
   }
 ]
