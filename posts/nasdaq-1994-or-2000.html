@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080b12" />
+
+  <title>나스닥 −14%, 1994년일까 2000년일까? 과거 46년 통계로 본 향후 1년 · Ghost.AI</title>
+  <meta name="description" content="나스닥이 고점 대비 13.7% 내리고 금리는 5%를 넘었습니다. 1980년 이후 나스닥이 사상 최고가에서 13% 넘게 처음 빠진 22번 중 16번은 1년 뒤 올라 있었습니다. 1994년형·박스권·2000년형 세 시나리오와 Ghost.AI 전략의 시나리오별 백테스트를 정리했습니다." />
+  <meta name="author" content="고스트에이아이 주식회사" />
+  <meta name="naver-site-verification" content="eeaad327c6c18df3fdcdd2fba6c85007d1da6e06" />
+  <link rel="canonical" href="https://www.ghostai.co.kr/posts/nasdaq-1994-or-2000.html" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Ghost.AI" />
+  <meta property="og:title" content="나스닥 −14%, 1994년일까 2000년일까? 과거 46년 통계로 본 향후 1년" />
+  <meta property="og:description" content="나스닥이 고점 대비 13.7% 내리고 금리는 5%를 넘었습니다. 1980년 이후 나스닥이 사상 최고가에서 13% 넘게 처음 빠진 22번 중 16번은 1년 뒤 올라 있었습니다. 1994년형·박스권·2000년형 세 시나리오와 Ghost.AI 전략의 시나리오별 백테스트를 정리했습니다." />
+  <meta property="og:url" content="https://www.ghostai.co.kr/posts/nasdaq-1994-or-2000.html" />
+  <meta property="og:image" content="https://www.ghostai.co.kr/assets/img/og-image.png" />
+  <meta property="og:locale" content="ko_KR" />
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BlogPosting",
+   "headline":"나스닥 −14%, 1994년일까 2000년일까? 과거 46년 통계로 본 향후 1년","datePublished":"2026-12-08","dateModified":"2026-12-08",
+   "url":"https://www.ghostai.co.kr/posts/nasdaq-1994-or-2000.html","inLanguage":"ko-KR",
+   "author":{"@type":"Organization","name":"고스트에이아이 주식회사"},
+   "publisher":{"@type":"Organization","name":"고스트에이아이 주식회사",
+                 "logo":{"@type":"ImageObject","url":"https://www.ghostai.co.kr/assets/img/logo.png"}}}
+  </script>
+
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261208" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="나스닥 −14%, 1994년일까 2000년일까? 과거 46년 통계로 본 향후 1년" />
+  <meta name="twitter:description" content="나스닥이 고점 대비 13.7% 내리고 금리는 5%를 넘었습니다. 1980년 이후 나스닥이 사상 최고가에서 13% 넘게 처음 빠진 22번 중 16번은 1년 뒤 올라 있었습니다. 1994년형·박스권·2000년형 세 시나리오와 Ghost.AI 전략의 시나리오별 백테스트를 정리했습니다." />
+  <meta name="twitter:image" content="https://www.ghostai.co.kr/assets/img/og-image.png" />
+  <style>
+    /* 4열 비교표 — 휴대폰에서도 Ghost.AI 열까지 한 화면에 보이게 칸 안에서 줄바꿈한다 (가로 밀기는 안전장치) */
+    .post .tbl { overflow-x: auto; margin: 18px 0; -webkit-overflow-scrolling: touch; }
+    .post .tbl table { margin: 0; }
+    .post .tbl th, .post .tbl td { word-break: keep-all; }  /* 「318만 달/러」처럼 낱말 중간에서 끊기지 않게 */
+    .post .chart-link { border-bottom: 0; display: block; }
+    .post .chart-link img { width: 100%; height: auto; }
+    .post .chart-hint { margin: -12px 0 0; font-size: .82rem; color: var(--muted-2); }
+    @media (max-width: 640px) {
+      .post .tbl table { font-size: .8rem; }
+      .post .tbl th, .post .tbl td { padding: 8px 6px; line-height: 1.45; }
+      .post .tbl td:first-child { min-width: 84px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="/" aria-label="Ghost.AI 홈">
+        <img src="../assets/img/logo.png" alt="" aria-hidden="true" />
+        <b>Ghost<span>.AI</span></b>
+      </a>
+      <nav class="nav-links" aria-label="사이트 내비게이션">
+        <a href="/">홈</a>
+        <a class="nav-compare" href="../compare.html">매매법 비교</a>
+        <a class="nav-signal" href="../signal.html"><span class="live-dot" aria-hidden="true"></span>오늘의 시그널</a>
+        <a href="../backtest.html">백테스트 성과</a>
+        <a class="nav-posts" href="./">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h11l5 5v11H4z" /><path d="M15 4v5h5" /><path d="M8 13h8" /><path d="M8 17h5" /></svg>
+          데일리 리포트
+        </a>
+        <a class="nav-premium" href="https://www.ghostai.co.kr/login">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5 7 11l5-6 5 6 4-3.5-2 11.5H5L3 7.5Z" /><path d="M5 21h14" /></svg>
+          회원 페이지<span class="soon">베타</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <article class="section-pad post">
+      <div class="wrap">
+        <div class="post-head">
+          <h1>나스닥 −14%, 1994년일까 2000년일까? 과거 46년 통계로 본 향후 1년</h1>
+          <p class="post-date"><time datetime="2026-12-08">2026-12-08</time> · Ghost.AI 특집</p>
+        </div>
+        <p><strong>👻 매일 시그널과 히스토리를 홈페이지에서 한눈에 → <a href="https://www.ghostai.co.kr">www.ghostai.co.kr</a></strong></p>
+        <p>&nbsp;</p>
+        <blockquote class="q-lede">
+        <p>나스닥 종합지수는 12월 7일 23,826으로 10월 6일 고점(27,600)보다 13.7% 낮습니다. 10년물 국채 금리는 5%를 넘었고, 이번 주에는 FOMC(12월 9일)와 11월 소비자물가(12월 10일)가 이어집니다.<br />
+        AI 혁명의 초입이라는 말이 나오는 지금이 인터넷 초입에서 금리를 올리던 1994년과 닮았는지, 거품이 꺼지기 직전의 1999~2000년과 닮았는지 1980년 이후 46년 데이터로 정리했습니다. 어느 쪽이 맞을지 단정하는 글이 아니라, 과거에 무엇이 있었고 무엇을 보면 되는지 정리한 글입니다.</p>
+        </blockquote>
+        <hr />
+        <h2>요약</h2>
+        <div class="tbl"><table>
+        <thead>
+        <tr>
+        <th></th>
+        <th><strong>① 1994형 — 쉬어 가는 해</strong></th>
+        <th><strong>② 박스권 — 방향 없는 1~2년</strong></th>
+        <th><strong>③ 2000형 — 하락 뒤 긴 박스권</strong></th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td>그때 나스닥</td>
+        <td>1994년 −3.2% → 1995년 +39.9%</td>
+        <td>2015~16년 2년 +13.7% · 2018년 −3.9%</td>
+        <td>2000년 3월 고점 → 2002년 바닥 −77.9%</td>
+        </tr>
+        <tr>
+        <td>과거 22번 중 1년 뒤</td>
+        <td>상승 16번</td>
+        <td>횡보 3번</td>
+        <td>하락 3번</td>
+        </tr>
+        <tr>
+        <td>Ghost.AI 의견 (주관)</td>
+        <td>약 55~65%</td>
+        <td>약 20~30%</td>
+        <td>약 10~15%</td>
+        </tr>
+        <tr>
+        <td>Ghost.AI 전략 (백테스트)</td>
+        <td>강함 — 2023년 +92.2%</td>
+        <td><strong>가장 약함</strong> — 2004~05년 −8.9%</td>
+        <td>하락 구간은 방어 — 2022년 +6.7%</td>
+        </tr>
+        </tbody>
+        </table></div>
+        <ul>
+        <li><strong>1980년 이후 나스닥이 사상 최고가에서 13% 넘게 처음 빠진 날은 22번 있었습니다.</strong> 1년 뒤에는 16번이 10% 넘게 올라 있었고, 3번은 ±10% 안의 제자리, 3번은 10% 넘게 내려 있었습니다.</li>
+        <li><strong>Ghost.AI 전략이 가장 약한 장은 급락이 아니라 박스권입니다.</strong> 다만 −13%를 넘은 뒤 1년 동안 제자리였던 경우는 22번 중 3번, 2년 뒤까지 제자리였던 경우는 21번 중 3번이었습니다.</li>
+        <li>표의 「Ghost.AI 의견」은 통계가 아니라 과거 횟수에 지금의 금리 상황을 얹은 주관적인 판단입니다.</li>
+        </ul>
+        <hr />
+        <h2>지금 어디에 있나 (12월 7일 종가 기준)</h2>
+        <p><a class="chart-link" href="../assets/img/posts/special_s1994_now.png" target="_blank" rel="noopener"><img alt="나스닥 종합지수 10월 6일 고점 이후" src="../assets/img/posts/special_s1994_now.png" loading="lazy" /></a></p>
+        <p class="chart-hint">차트를 누르면 원본 크기로 볼 수 있습니다.</p>
+        <div class="tbl"><table>
+        <thead>
+        <tr>
+        <th>항목</th>
+        <th>값</th>
+        <th>의미</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td>나스닥 종합지수</td>
+        <td>23,826</td>
+        <td>10월 6일 고점 27,600 대비 −13.7%</td>
+        </tr>
+        <tr>
+        <td>10년물 국채 금리</td>
+        <td>5.00%</td>
+        <td>12월 1일부터 닷새 연속 5% 위</td>
+        </tr>
+        <tr>
+        <td>3개월물 국채 금리</td>
+        <td>4.23%</td>
+        <td>6개월 전 3.63%에서 올라옴</td>
+        </tr>
+        <tr>
+        <td>이번 주 일정</td>
+        <td>12/9 FOMC · 브로드컴 실적, 12/10 11월 소비자물가</td>
+        <td>시장은 0.25%p 인상을 거의 확실하게 반영</td>
+        </tr>
+        </tbody>
+        </table></div>
+        <p>금리를 올리는 와중의 조정입니다. 올해는 이미 한 번 비슷한 일이 있었습니다. 3월 30일 나스닥은 직전 고점보다 13.2% 낮았지만 4월 15일 신고가를 다시 썼고, 10월 6일 27,600까지 올랐습니다.</p>
+        <p>→ 한줄 정리 : <strong>고점 대비 −14%, 금리 5%. 1994년과 2000년 사이 어딘가에 있습니다.</strong></p>
+        <p>&nbsp;</p>
+        <h2>과거 46년, 비슷한 자리 22번</h2>
+        <p><a class="chart-link" href="../assets/img/posts/special_s1994_history_color.png" target="_blank" rel="noopener"><img alt="1980년 이후 나스닥이 사상 최고가 대비 −13%를 처음 넘은 22번과 1년 뒤 결과" src="../assets/img/posts/special_s1994_history_color.png" loading="lazy" /></a></p>
+        <p class="chart-hint">차트를 누르면 원본 크기로 볼 수 있습니다.</p>
+        <p>나스닥 종합지수가 사상 최고가보다 13% 넘게 처음 내려간 날을 1980년부터 셌습니다. 고점 대비 5% 안으로 회복하면 다음 하락을 새로 셉니다. 1년(252거래일)이 지나지 않은 올해 3월·11월은 빼고 22번입니다.</p>
+        <div class="tbl"><table>
+        <thead>
+        <tr>
+        <th>1년 뒤</th>
+        <th>횟수</th>
+        <th>해당 연도</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td>10% 넘게 상승</td>
+        <td><strong>16번</strong></td>
+        <td>1980 · 1986 · 1990(8월) · 1992 · 1994 · 1996 · 1997(2번) · 1998 · 1999 · 2015 · 2016 · 2018 · 2020 · 2024 · 2025</td>
+        </tr>
+        <tr>
+        <td>±10% 안 제자리</td>
+        <td>3번</td>
+        <td>1981 · 1987 · 1990(1월)</td>
+        </tr>
+        <tr>
+        <td>10% 넘게 하락</td>
+        <td>3번</td>
+        <td>1983 (−12.8%) · 2000 (−60.4%) · 2022 (−17.7%)</td>
+        </tr>
+        </tbody>
+        </table></div>
+        <ul>
+        <li>그날 3개월물 금리가 3.5% 이상이었던 17번만 보면 12번 상승 · 3번 제자리 · 2번 하락이었습니다. 금리가 높을 때도 비율은 크게 다르지 않았습니다.</li>
+        <li>2년 뒤로 보면 21번 중 16번 상승(15% 넘게) · 3번 제자리 · 2번 하락이었습니다.</li>
+        <li>22번은 많은 숫자가 아닙니다. 비율을 그대로 확률로 받아들이기는 어렵습니다.</li>
+        </ul>
+        <p>→ 한줄 정리 : <strong>과거 22번 중 16번은 1년 뒤 올라 있었습니다.</strong></p>
+        <p>&nbsp;</p>
+        <h2>시나리오 ① 1994형 — 쉬어 가는 해</h2>
+        <p><a class="chart-link" href="../assets/img/posts/special_s1994_s1994.png" target="_blank" rel="noopener"><img alt="1994년 금리 인상기와 그 뒤의 나스닥" src="../assets/img/posts/special_s1994_s1994.png" loading="lazy" /></a></p>
+        <p class="chart-hint">차트를 누르면 원본 크기로 볼 수 있습니다.</p>
+        <p>1994년은 인터넷이 막 퍼지기 시작한 해였습니다. 연준이 금리를 올리면서 3개월물 금리는 3.03%에서 5.53%로 뛰었습니다. 나스닥은 그해 −3.2%로 제자리였고, 6월 24일에는 고점 대비 −13.7%까지 내려갔습니다.</p>
+        <p>그 뒤 1년 동안 나스닥은 +35.3% 올랐습니다. 1995년 한 해는 +39.9%, 1995년부터 1999년까지는 +441%였습니다. 금리 인상기의 조정이 기술 혁명의 끝이 아니라 쉬어 가는 구간이었던 경우입니다.</p>
+        <p>→ 한줄 정리 : <strong>금리를 올리던 1994년의 제자리걸음은 1995~99년 상승의 출발점이었습니다.</strong></p>
+        <p>&nbsp;</p>
+        <h2>시나리오 ② 박스권 — 방향 없는 1~2년</h2>
+        <p><a class="chart-link" href="../assets/img/posts/special_s1994_box.png" target="_blank" rel="noopener"><img alt="2015~16년과 2018년의 박스권" src="../assets/img/posts/special_s1994_box.png" loading="lazy" /></a></p>
+        <p class="chart-hint">차트를 누르면 원본 크기로 볼 수 있습니다.</p>
+        <p>크게 무너지지도, 추세를 다시 만들지도 못하고 오르내리기만 하는 장입니다. 2015~16년 나스닥은 2년 동안 +13.7%였지만 중간에 −18.2%까지 밀렸습니다. 2018년은 금리를 올리던 해로, 한 해 −3.9%에 중간 최대 −23.6%였습니다.</p>
+        <p>두 경우 모두 그 뒤에는 결국 올랐습니다. 하지만 그 사이 1~2년은 방향 없이 흔들렸습니다.</p>
+        <p>→ 한줄 정리 : <strong>박스권은 무너지지 않지만, 앞으로도 가지 않습니다.</strong></p>
+        <p>&nbsp;</p>
+        <h2>시나리오 ③ 2000형 — 혁명은 진짜, 주가는 먼저</h2>
+        <p><a class="chart-link" href="../assets/img/posts/special_s1994_s2000.png" target="_blank" rel="noopener"><img alt="1999~2008년 나스닥" src="../assets/img/posts/special_s1994_s2000.png" loading="lazy" /></a></p>
+        <p class="chart-hint">차트를 누르면 원본 크기로 볼 수 있습니다.</p>
+        <p>인터넷 혁명은 진짜였지만 주가가 먼저 앞서갔습니다. 1999년 8월에도 나스닥은 고점 대비 −13%까지 조정을 받았고, 그 뒤 1년은 +54.6%였습니다. 하지만 2년 뒤에는 −21.0%였습니다. 2000년 3월 고점 5,049에서 2002년 10월 1,114까지 −77.9% 내렸고, 그 뒤 2004~07년 4년 동안은 +32.4%에 그친 긴 박스권이 이어졌습니다.</p>
+        <p>→ 한줄 정리 : <strong>기술이 세상을 바꿔도, 주가가 먼저 꺼질 수 있습니다.</strong></p>
+        <p>&nbsp;</p>
+        <h2>Ghost.AI 의견 — 어느 쪽이 더 가능성이 높은가</h2>
+        <p><a class="chart-link" href="../assets/img/posts/special_s1994_odds.png" target="_blank" rel="noopener"><img alt="과거 22번의 결과와 Ghost.AI 주관 의견" src="../assets/img/posts/special_s1994_odds.png" loading="lazy" /></a></p>
+        <p class="chart-hint">차트를 누르면 원본 크기로 볼 수 있습니다.</p>
+        <p><strong>아래 범위는 통계가 아니라 Ghost.AI의 주관적인 의견입니다.</strong></p>
+        <div class="tbl"><table>
+        <thead>
+        <tr>
+        <th>시나리오</th>
+        <th>Ghost.AI 의견 (향후 1~2년)</th>
+        <th>근거</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td>① 추세 재개 (1994형)</td>
+        <td>약 55~65%</td>
+        <td>과거 22번 중 16번이 1년 뒤 상승. 지금 낙폭(−14%)은 거품이 꺼질 때의 낙폭이 아님</td>
+        </tr>
+        <tr>
+        <td>② 1~2년 박스권 (2015·2018형)</td>
+        <td>약 20~30%</td>
+        <td>1년 뒤 제자리는 22번 중 3번이지만, 금리가 아직 오르는 중이라 조금 더 높게 봄</td>
+        </tr>
+        <tr>
+        <td>③ 하락 뒤 긴 박스권 (2000형)</td>
+        <td>약 10~15%</td>
+        <td>22번 중 하락 3번. AI 투자가 꺾이는 신호가 나오면 높아짐</td>
+        </tr>
+        </tbody>
+        </table></div>
+        <p>→ 한줄 정리 : <strong>과거 숫자는 ①을 가리키지만, 금리가 오르는 동안은 ②를 열어 둡니다.</strong></p>
+        <p>&nbsp;</p>
+        <h2>Ghost.AI 전략은 시나리오마다 어땠나</h2>
+        <p>같은 조건으로 백테스트했습니다(2010년 전은 QQQ 3배에서 비용을 뺀 가상 TQQQ, 매매 비용 0.08%, 현금 이자 미반영).</p>
+        <p><a class="chart-link" href="../assets/img/posts/special_s1994_strat_up.png" target="_blank" rel="noopener"><img alt="금리가 높을 때의 상승장 — Ghost.AI 전략 vs TQQQ vs QQQ" src="../assets/img/posts/special_s1994_strat_up.png" loading="lazy" /></a></p>
+        <p class="chart-hint">차트를 누르면 원본 크기로 볼 수 있습니다.</p>
+        <p><strong>상승장에서는 강했습니다.</strong> 금리가 4~5%였던 2023년 +92.2%, 2024~25년 +231.7%였습니다. 다만 2023년(+193.1%)과 2007년처럼 TQQQ를 그냥 들고 있는 쪽이 더 번 해도 있습니다.</p>
+        <p><a class="chart-link" href="../assets/img/posts/special_s1994_strat_down.png" target="_blank" rel="noopener"><img alt="하락장 — Ghost.AI 전략 vs TQQQ vs QQQ" src="../assets/img/posts/special_s1994_strat_down.png" loading="lazy" /></a></p>
+        <p class="chart-hint">차트를 누르면 원본 크기로 볼 수 있습니다.</p>
+        <p><strong>하락장에서는 버텼습니다.</strong> TQQQ가 −79.2% 내린 2022년에 +6.7%였고, 2001년(+47.1%)과 2002년(+6.3%)도 플러스였습니다.</p>
+        <p><a class="chart-link" href="../assets/img/posts/special_s1994_strat_box.png" target="_blank" rel="noopener"><img alt="박스권 — Ghost.AI 전략의 약점" src="../assets/img/posts/special_s1994_strat_box.png" loading="lazy" /></a></p>
+        <p class="chart-hint">차트를 누르면 원본 크기로 볼 수 있습니다.</p>
+        <p><strong>가장 약한 장은 박스권입니다.</strong> 2004~05년 나스닥이 제자리였을 때 Ghost.AI 전략은 −8.9%로 QQQ(+10.8%)보다 못했고, 중간에 −28.0%까지 내려갔습니다. 2018년은 +3.9%로 끝났지만 중간 최대 −33.1%를 겪었습니다. 오를 때 사고 내릴 때 파는 매매가 방향 없는 장에서는 거듭 손해로 돌아오기 때문입니다.</p>
+        <p>그래도 박스권으로 들어갈 가능성은 높지 않았습니다. 나스닥이 고점에서 13% 넘게 빠진 뒤 1년 동안 제자리였던 경우는 22번 중 3번, 2년 뒤까지 제자리였던 경우는 21번 중 3번이었습니다.</p>
+        <p>→ 한줄 정리 : <strong>약점은 박스권이고, 과거 비슷한 자리에서 박스권이 온 경우는 7번에 1번꼴이었습니다.</strong></p>
+        <p>&nbsp;</p>
+        <h2>어느 쪽으로 가는지 보여 줄 단서</h2>
+        <p><a class="chart-link" href="../assets/img/posts/special_s1994_clues.png" target="_blank" rel="noopener"><img alt="어느 시나리오인지 가늠할 단서" src="../assets/img/posts/special_s1994_clues.png" loading="lazy" /></a></p>
+        <p class="chart-hint">차트를 누르면 원본 크기로 볼 수 있습니다.</p>
+        <div class="tbl"><table>
+        <thead>
+        <tr>
+        <th>단서</th>
+        <th>언제</th>
+        <th>① 쪽이면</th>
+        <th>②·③ 쪽이면</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td>FOMC</td>
+        <td>12월 9일</td>
+        <td>「이번이 마지막 인상」 신호</td>
+        <td>인상이 더 이어질 것이라는 신호</td>
+        </tr>
+        <tr>
+        <td>브로드컴 실적</td>
+        <td>12월 9일 장 마감 뒤</td>
+        <td>AI 투자 전망 유지·상향</td>
+        <td>AI 투자 전망 하향</td>
+        </tr>
+        <tr>
+        <td>나스닥 6개월 등락</td>
+        <td>매일</td>
+        <td>±10% 띠를 벗어나 위로</td>
+        <td>±10% 안에 머물고 금리는 계속 상승</td>
+        </tr>
+        </tbody>
+        </table></div>
+        <p>나스닥 6개월 등락은 12월 7일 기준 −8.1%로 ±10% 띠 안에 있습니다.</p>
+        <p>&nbsp;</p>
+        <h2>Ghost.AI 전략은 지금 어떤 상태인가</h2>
+        <p>Ghost.AI 전략은 10월 19일 실계좌에서 TQQQ를 약 71달러에 전량 매도했고, 그 뒤 TQQQ는 11월 20일 종가 41.20달러까지 내렸습니다. V0.4 전략은 11월 23일 시가 50.14달러에 비중 50%로 다시 샀고, 12월 3일 75%로 늘렸다가 12월 7일 시가 47.61달러에 50%로 줄였습니다.</p>
+        <p>12월 7일 기준 <strong>TQQQ 일부 보유 중(비중 50%)</strong> 입니다. 종가는 47.02달러, 보유 기간 전략 수익률은 −4.72%입니다. 11월 2일 V0.4 공식 전환 이후 전략 수익률은 −2.81%입니다.</p>
+        <p>홈페이지 「오늘의 시그널」은 V0.3 기준이라 현금 보유로 표시됩니다.</p>
+        <p>이 전략은 세 시나리오 가운데 하나를 골라 미리 움직이지 않습니다. 매일 장 마감 뒤 나온 신호대로 비중을 정하고, 그 결과를 그대로 기록합니다.</p>
+        <p>→ 한줄 정리 : <strong>시나리오는 미리 정해 두고, 판단은 그날의 숫자로 합니다.</strong></p>
+        <p>&nbsp;</p>
+        <h2>어느 시나리오로 가는지, 매일 기록으로 확인하세요</h2>
+        <p>Ghost.AI는 전략의 신호를 매일 장 마감 후 홈페이지에 공개하고, 지난 신호는 고치거나 지우지 않고 그대로 쌓아 둡니다. <a href="https://www.ghostai.co.kr/join">회원 가입</a>하시면 V0.4 전략의 매일 비중과 분석 레포트를 확인하실 수 있습니다. 이메일과 필명만으로 가입하실 수 있고, 서비스 사용료는 받지 않습니다.</p>
+        <p><strong>👻 모든 신호 기록이 공개된 Ghost.AI 홈페이지 → <a href="https://www.ghostai.co.kr">www.ghostai.co.kr</a></strong></p>
+        <hr />
+        <p><em>Ghost.AI — Quantitative AI Investment</em><br />
+        <em>Model: DeepGhost v0.4 | Transformer-Based Deep Learning</em><br />
+        <em>Coverage: 14 tickers | Updated every trading day after US market close</em></p>
+        <blockquote>
+        <p>⚠️ 본 자료는 정보 제공 목적으로만 작성되었으며 투자 권유가 아닙니다. 시나리오별 의견은 Ghost.AI의 주관적인 판단이며 전망이나 목표가가 아닙니다. 백테스트는 실제 수익이 아니며 세금은 반영하지 않았습니다. 과거 성과가 미래 수익을 보장하지 않습니다. TQQQ는 3배 레버리지 상품으로 원금 손실이 클 수 있습니다. 모든 투자의 책임은 투자자 본인에게 있습니다.</p>
+        </blockquote>
+        <hr />
+        <p><strong>[유의사항]</strong></p>
+        <ul>
+        <li>본 서비스는 불특정 다수를 대상으로 발행되는 <strong>단방향 정보 제공</strong> 서비스이며, 투자자 개인의 재산 상황·투자 목적·위험 선호도를 반영한 개별 투자 조언이 아닙니다.</li>
+        <li>고스트에이아이 주식회사는 고객과 <strong>쌍방향 의사소통(개별 상담, 맞춤형 자문 등)을 제공하지 않습니다.</strong></li>
+        <li>본 콘텐츠는 투자 권유 또는 매매 주문의 청약·청약의 권유에 해당하지 않으며, 최종 투자 판단 및 그에 따른 손익의 책임은 전적으로 투자자 본인에게 있습니다.</li>
+        </ul>
+        <p>고스트에이아이 주식회사</p>
+      </div>
+    </article>
+
+    <section class="section-pad">
+      <div class="wrap">
+        <div data-share hidden></div>
+        <div class="sig-cta reveal">
+          <h2>다른 매매법도 같은 조건으로 비교했습니다</h2>
+          <p>무한매수법·200일선·9Sig·HFEA 등 많이 따라 하는 레버리지 매매법을 2000년부터 같은 조건으로 재현한 결과를 한 페이지에 모았습니다.</p>
+          <div class="cta-row">
+            <a class="btn btn-premium" data-link="join" href="https://www.ghostai.co.kr/join">베타 회원 가입하기</a>
+            <a class="btn btn-secondary" href="../compare.html">매매법 비교 전체 보기</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="legal">
+        <p><strong>투자 유의사항</strong> &middot; 본 자료는 정보 제공 목적이며 투자 권유가 아닙니다. 투자에 대한 최종 판단과 책임은 본인에게 있습니다. 과거의 성과가 미래의 수익을 보장하지 않습니다.</p>
+        <p class="company"><b>고스트에이아이 주식회사</b> <span>이메일 <a href="mailto:contact@ghostai.co.kr">contact@ghostai.co.kr</a></span></p>
+      </div>
+      <div class="copyright"><span>© 2026 고스트에이아이 주식회사 (Ghost.AI Inc.). All rights reserved.</span></div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+  <script src="../assets/js/ref.js?v=20261029" defer></script>
+  <script src="../assets/js/share.js?v=20261106b" defer></script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
