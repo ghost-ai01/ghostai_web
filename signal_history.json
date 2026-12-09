@@ -1252,5 +1252,16 @@
     "hold_days": null,
     "note": "현금 보유 중 (관망)",
     "published_at": "2026-12-09T07:46:45+09:00"
+  },
+  {
+    "date": "2026-12-09",
+    "action": "CASH",
+    "close": 49.119998931884766,
+    "entry_date": null,
+    "entry_price": null,
+    "pnl_pct": null,
+    "hold_days": null,
+    "note": "현금 보유 중 (관망)",
+    "published_at": "2026-12-10T06:43:20+09:00"
   }
 ]
