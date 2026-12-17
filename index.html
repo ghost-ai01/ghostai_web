@@ -89,7 +89,7 @@
   <link rel="shortcut icon" href="assets/img/favicon.ico" />
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
 
-  <link rel="stylesheet" href="assets/css/style.css?v=20261217" />
+  <link rel="stylesheet" href="assets/css/style.css?v=20261217b" />
 </head>
 <body>
   <div class="bg" aria-hidden="true"></div>
@@ -119,13 +119,6 @@
   </header>
 
   <main id="top">
-    <!-- 유사투자자문업 고지 (2026-12-17~) — 신고서 「통신 초기화면」 캡처 대상이라 첫 화면(히어로 위)에 둔다.
-         하단 .legal 「투자 유의사항」·회원 앱 _advisory-notice.tsx 와 같은 내용 — 고칠 때 함께. -->
-    <aside class="advisory-bar" aria-label="투자 유의사항">
-      <div class="wrap">
-        <p><b>투자 유의사항</b> &middot; 고스트에이아이 주식회사는 금융투자업자(투자자문업자·투자일임업자)가 아닌 <b>유사투자자문업자</b>로, 불특정 다수에게 같은 정보를 제공하며 <b>개별적인 투자 상담과 자금 운용은 하지 않습니다.</b> 투자에는 <b>원금 손실</b>이 생길 수 있으며, 그 손실과 투자 판단의 책임은 투자자 본인에게 있습니다.</p>
-      </div>
-    </aside>
     <!-- ===================== Hero ===================== -->
     <section class="hero">
       <div class="wrap hero-grid">
@@ -140,6 +133,9 @@
           Ghost.AI는 딥러닝 모델로 미국 주식 시장을 매일 분석하고,
           명확한 매매 시그널과 시황 인사이트를 리포트·영상으로 전합니다.
         </p>
+        <!-- 유사투자자문업 고지 (2026-12-17~) — 신고서 「통신 초기화면」 캡처 대상. 데스크톱 1440×900·휴대폰 390×844 첫 화면에 보여야 한다.
+             대표 문구 바로 아래(사용자 선택 A안). 하단 .legal 「투자 유의사항」·회원 앱 _advisory-notice.tsx 와 같은 내용 — 고칠 때 함께. -->
+        <p class="hero-advisory reveal in d2" role="note" aria-label="투자 유의사항"><b>투자 유의사항</b> &middot; 고스트에이아이 주식회사는 금융투자업자(투자자문업자·투자일임업자)가 아닌 <b>유사투자자문업자</b>로, 불특정 다수에게 같은 정보를 제공하며 <b>개별적인 투자 상담과 자금 운용은 하지 않습니다.</b> 투자에는 <b>원금 손실</b>이 생길 수 있으며, 그 손실과 투자 판단의 책임은 투자자 본인에게 있습니다.</p>
         <!-- 처음 온 사람이 버튼 네 개를 보고 어디를 눌러야 할지 모르는 문제.
              소개 페이지가 그 자리를 받는다. 다섯 번째 버튼으로 CTA 줄에 끼우면
              색을 하나 더 써야 하고 그러면 시그널·회원 버튼과 주목도를 다툰다.
