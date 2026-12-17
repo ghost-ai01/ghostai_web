@@ -1862,3 +1862,12 @@ main:not(:has(.ab-alt)) > section.section-pad:nth-of-type(odd) {
   .post-nav a.next { grid-column: auto; }
   .post-same time { width: 76px; }
 }
+
+/* ---------- 유사투자자문업 고지 바 (2026-12-17~, 홈 첫 화면 · 신고서 「통신 초기화면」) ---------- */
+.advisory-bar { border-bottom: 1px solid var(--line); background: var(--ink-2); }
+.advisory-bar p {
+  margin: 0; padding: 10px 0 10px 12px; border-left: 2px solid var(--gold);
+  font-size: 0.8rem; line-height: 1.65; color: var(--muted);
+}
+.advisory-bar b { color: var(--text); font-weight: 600; }
+@media (max-width: 620px) { .advisory-bar p { font-size: 0.74rem; padding: 8px 0 8px 10px; } }
