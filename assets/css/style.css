@@ -1574,6 +1574,22 @@ table.sig-hist { width: 100%; border-collapse: collapse; min-width: 560px; font-
   .hero-links { gap: 6px 20px; }
 }
 
+/* ---------- 데스크톱 내비 간격 (2026-12-18) ----------
+   「퀀트 파이프라인」 탭이 들어가 하위 페이지 메뉴가 9개가 됐다. 기존 간격으로는
+   1120px 폭에 다 들어가지 않아 글자가 두 줄로 꺾였다 → 줄바꿈을 막고 간격을 줄인다.
+   모바일(760px 이하)은 아래 «모바일 내비» 블록이 따로 정한다. */
+@media (min-width: 761px) {
+  .nav-links { gap: 2px; }
+  .nav-links a { white-space: nowrap; padding: 8px 11px; }
+  .nav-links a.nav-premium { padding: 8px 13px; }
+}
+/* 태블릿·좁은 노트북 폭: 로고 글자를 감추고(그림은 남김) 메뉴 줄은 모바일처럼 옆으로 밀어 본다. */
+@media (min-width: 761px) and (max-width: 1140px) {
+  .site-header .brand b { display: none; }
+  .nav-links { min-width: 0; overflow-x: auto; scrollbar-width: none; margin-left: 12px; }
+  .nav-links::-webkit-scrollbar { display: none; }
+}
+
 /* =========================================================================
    모바일 내비 — 반드시 파일의 마지막에 둔다.
    .nav-premium / .nav-posts 의 기본 규칙이 이 블록보다 앞에 있으면 명시도가
@@ -1602,6 +1618,9 @@ table.sig-hist { width: 100%; border-collapse: collapse; min-width: 560px; font-
     background: linear-gradient(90deg, rgba(8,11,18,0), rgba(8,11,18,0.92));
   }
   .nav-links::-webkit-scrollbar { display: none; }
+  /* 스크롤 영역 끝 여백 — 가로 스크롤 줄은 오른쪽 padding 이 스크롤 길이에 안 잡혀
+     마지막 항목(퀀트 파이프라인)이 흐림 층 밑에 잘렸다 (2026-12-18). */
+  .nav-links::after { content: ""; flex: 0 0 64px; }
   .nav-links a { flex: none; white-space: nowrap; font-size: 0.84rem; padding: 6px 12px; }
   .nav-links a.nav-signal { padding: 6px 12px; }
   .nav-links a.nav-premium {

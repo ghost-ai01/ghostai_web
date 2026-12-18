@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080b12" />
+
+  <title>고스트 퀀트 파이프라인 플랫폼 — 내 컴퓨터에서 하는 퀀트 학습·백테스트</title>
+  <meta name="description" content="내 컴퓨터에 퀀트 연구 환경을 갖추는 학습·백테스트 플랫폼. 한 번 구매로 계속 사용하며, 종목·기간·학습 조건은 사용자가 직접 선택합니다. 매매 시그널·종목 추천·투자 상담은 제공하지 않습니다." />
+  <meta name="author" content="고스트에이아이 주식회사" />
+
+  <link rel="canonical" href="https://www.ghostai.co.kr/pipeline.html" />
+  <meta property="og:url" content="https://www.ghostai.co.kr/pipeline.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Ghost.AI" />
+  <meta property="og:title" content="고스트 퀀트 파이프라인 플랫폼" />
+  <meta property="og:description" content="내 컴퓨터에 퀀트 연구 환경을 갖추는 학습·백테스트 플랫폼. 한 번 구매로 계속 사용." />
+  <meta property="og:image" content="https://www.ghostai.co.kr/assets/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="고스트 퀀트 파이프라인 플랫폼" />
+  <meta name="twitter:description" content="내 컴퓨터에 퀀트 연구 환경을 갖추는 학습·백테스트 플랫폼. 한 번 구매로 계속 사용." />
+  <meta name="twitter:image" content="https://www.ghostai.co.kr/assets/img/og-image.png" />
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon.png" />
+  <link rel="shortcut icon" href="assets/img/favicon.ico" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+
+  <link rel="stylesheet" href="assets/css/style.css?v=20261111" />
+  <style>
+    .pl-hero { padding: 64px 0 40px; }
+    .pl-hero h1 { margin: 22px 0 0; font-size: clamp(2rem, 5.6vw, 3.4rem); line-height: 1.12; letter-spacing: -0.03em; font-weight: 800; }
+    .pl-hero h1 .mark { color: var(--gold); }
+    .pl-hero .lede { margin: 18px 0 0; max-width: 680px; font-size: clamp(1rem, 2.3vw, 1.15rem); color: var(--muted); }
+    .pl-points { display: grid; gap: 16px; grid-template-columns: repeat(3, 1fr); margin-top: 40px; }
+    .pl-point { padding: 24px; border-radius: var(--radius); background: linear-gradient(180deg, var(--ink-3), var(--ink-2)); border: 1px solid var(--line); }
+    .pl-point b { display: block; font-size: 1.05rem; color: var(--text); }
+    .pl-point p { margin: 8px 0 0; color: var(--muted); font-size: .95rem; }
+    .pl-point .n { font-family: var(--f-mono); font-size: .78rem; color: var(--cyan); letter-spacing: .12em; }
+
+    .pl-sec { padding: 34px 0; border-top: 1px solid var(--line); }
+    .pl-sec h2 { margin: 0 0 16px; font-size: clamp(1.3rem, 3.4vw, 1.65rem); font-weight: 800; letter-spacing: -0.02em; }
+    .pl-sec h2 .k { display: block; font-size: .74rem; letter-spacing: .16em; color: var(--cyan); font-weight: 700; margin-bottom: 8px; text-transform: uppercase; }
+    .pl-sec p, .pl-sec li { color: var(--muted); line-height: 1.75; }
+    .pl-sec strong { color: var(--text); }
+    .pl-sec ul, .pl-sec ol { margin: 0; padding-left: 1.25em; }
+    .pl-sec li + li { margin-top: 6px; }
+    .pl-sec a { color: var(--gold-hi); text-decoration: underline; text-underline-offset: 3px; }
+
+    .pl-table { width: 100%; border-collapse: collapse; font-size: .96rem; }
+    .pl-table th, .pl-table td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+    .pl-table th { width: 26%; color: var(--text); font-weight: 700; white-space: nowrap; }
+    .pl-table td { color: var(--muted); }
+    .pl-table tr:last-child th, .pl-table tr:last-child td { border-bottom: 0; }
+    .pl-box { border: 1px solid var(--line); border-radius: var(--radius); background: rgba(255,255,255,.02); padding: 6px 8px; }
+    .pl-no { border-color: rgba(255,99,99,.28); background: rgba(255,99,99,.04); padding: 20px 22px; }
+    .pl-no li::marker { color: #ff7b7b; }
+    .pl-warn { border-color: rgba(214,174,96,.32); background: rgba(214,174,96,.05); padding: 20px 22px; }
+
+    .pl-steps { list-style: none; padding: 0 !important; display: grid; gap: 12px; counter-reset: st; }
+    .pl-steps li { counter-increment: st; position: relative; padding: 16px 18px 16px 62px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: rgba(255,255,255,.02); margin: 0 !important; }
+    .pl-steps li::before { content: counter(st); position: absolute; left: 18px; top: 14px; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: .92rem; color: var(--ink); background: var(--gold); }
+    .pl-steps li span { display: block; font-size: .9rem; }
+
+    .pl-mail { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; padding: 26px; border-radius: var(--radius); border: 1px solid rgba(214,174,96,.32); background: linear-gradient(180deg, rgba(214,174,96,.08), rgba(214,174,96,.02)); }
+    .pl-mail .addr { font-family: var(--f-mono); font-size: 1.12rem; color: var(--gold-hi); }
+    .pl-mail p { margin: 0; flex: 1 1 280px; }
+
+    .pl-foot { padding: 28px 0 40px; border-top: 1px solid var(--line); color: var(--muted-2); font-size: .86rem; line-height: 1.8; }
+    .pl-foot span + span::before { content: "|"; margin: 0 9px; opacity: .5; }
+    .pl-foot a { color: var(--muted); }
+
+    @media (max-width: 760px) {
+      .pl-points { grid-template-columns: 1fr; }
+      .pl-table th { width: auto; white-space: normal; display: block; padding-bottom: 2px; border-bottom: 0; }
+      .pl-table td { display: block; padding-top: 2px; }
+      .pl-foot span + span::before { content: ""; margin: 0; }
+      .pl-foot span { display: block; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+
+  <!-- ===================== Header ===================== -->
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="/" aria-label="Ghost.AI 홈">
+        <img src="assets/img/logo.png" alt="" aria-hidden="true" />
+        <b>Ghost<span>.AI</span></b>
+      </a>
+      <nav class="nav-links" aria-label="사이트 내비게이션">
+        <a href="/">홈</a>
+        <a class="nav-about" href="about.html">소개</a>
+        <a class="nav-compare" href="compare.html">매매법 비교</a>
+        <a class="nav-signal" href="signal.html"><span class="live-dot" aria-hidden="true"></span>오늘의 시그널</a>
+        <a href="backtest.html">백테스트 성과</a>
+        <a class="nav-posts" href="posts/">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h11l5 5v11H4z" /><path d="M15 4v5h5" /><path d="M8 13h8" /><path d="M8 17h5" /></svg>
+          데일리 리포트
+        </a>
+        <a class="nav-pipeline active" href="pipeline.html" aria-current="page">퀀트 파이프라인</a>
+        <a class="nav-premium" data-link="login" href="https://www.ghostai.co.kr/login">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5 7 11l5-6 5 6 4-3.5-2 11.5H5L3 7.5Z" /><path d="M5 21h14" /></svg>
+          회원 페이지<span class="soon">베타</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===================== Hero ===================== -->
+    <section class="pl-hero">
+      <div class="wrap">
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Quant Pipeline Platform</span>
+        <h1>고스트 퀀트<br /><span class="mark">파이프라인 플랫폼</span></h1>
+        <p class="lede">내 컴퓨터에 퀀트 연구 환경을 갖추는 학습·백테스트 플랫폼입니다. 한 번 구매로 계속 사용합니다.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:contact@ghostai.co.kr?subject=%ED%80%80%ED%8A%B8%20%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8%20%EA%B5%AC%EB%A7%A4%20%EB%AC%B8%EC%9D%98">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>
+            이메일로 문의하기
+          </a>
+        </div>
+
+        <div class="pl-points">
+          <div class="pl-point"><span class="n">01</span><b>직접 학습</b><p>퀀트 모델을 내 컴퓨터에서 직접 학습합니다.</p></div>
+          <div class="pl-point"><span class="n">02</span><b>과거 데이터로 검증</b><p>학습한 모델과 규칙을 과거 데이터로 백테스트합니다.</p></div>
+          <div class="pl-point"><span class="n">03</span><b>조건은 직접 선택</b><p>종목·기간·학습 조건은 사용자가 직접 고릅니다.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <!-- 상품 구성과 가격 -->
+      <section class="pl-sec" id="price">
+        <h2><span class="k">Product &amp; Price</span>상품 구성과 가격</h2>
+        <div class="pl-mail">
+          <p>상품 구성과 가격은 이메일로 문의해 주세요. 상세 자료와 함께 안내해 드립니다.</p>
+          <a class="addr" href="mailto:contact@ghostai.co.kr">contact@ghostai.co.kr</a>
+        </div>
+      </section>
+
+      <!-- 시스템 요구사항 -->
+      <section class="pl-sec" id="requirements">
+        <h2><span class="k">Requirements</span>시스템 요구사항</h2>
+        <div class="pl-box">
+          <table class="pl-table">
+            <tbody>
+              <tr><th scope="row">운영체제</th><td>Ubuntu 24.04 LTS 이상 (64비트 x86_64)<br /><strong>Windows·macOS 는 지원하지 않습니다.</strong></td></tr>
+              <tr><th scope="row">Python</th><td>3.12 이상</td></tr>
+              <tr><th scope="row">메모리(RAM)</th><td>8GB 이상, 16GB 권장 (종목 수와 모델 크기에 따라 늘어납니다)</td></tr>
+              <tr><th scope="row">저장 공간</th><td>10GB 이상 (설치에 약 6GB, 나머지는 데이터·학습 결과)</td></tr>
+              <tr><th scope="row">GPU</th><td>선택 사항 — 없으면 CPU 로 실행됩니다.<br />NVIDIA GPU 를 쓸 때: Turing 세대(GeForce RTX 20 시리즈) 이상, NVIDIA 드라이버 580 이상(CUDA 13 대응). CUDA 라이브러리는 설치 과정에서 함께 설치됩니다.<br />VRAM 은 모델 크기에 따라 다르며 4GB 이상을 권장합니다. AMD·Intel GPU 는 지원하지 않습니다.</td></tr>
+              <tr><th scope="row">인터넷</th><td>설치와 데이터 수집 때 필요합니다.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 데이터 -->
+      <section class="pl-sec" id="data">
+        <h2><span class="k">Data</span>데이터</h2>
+        <ul>
+          <li>시장 데이터는 이용자가 <strong>본인 계정으로 외부 데이터 서비스에서 직접 수집</strong>합니다.</li>
+          <li>수집 대상(종목·시장)은 이용자가 직접 선택합니다.</li>
+          <li>회사는 시장 데이터 파일을 배포하지 않습니다.</li>
+        </ul>
+      </section>
+
+      <!-- 제공하지 않는 것 -->
+      <section class="pl-sec" id="not-included">
+        <h2><span class="k">Not Included</span>제공하지 않는 것</h2>
+        <div class="pl-box pl-no">
+          <ul>
+            <li>매매 시그널, 가격·방향 예측, 종목 추천</li>
+            <li>실전용 학습 모델</li>
+            <li>추천 설정, 시장 전망</li>
+            <li>자동주문 기능</li>
+            <li>투자 상담, 전략 점검</li>
+          </ul>
+        </div>
+        <p>함께 드리는 예시 웨이트는 사용법 설명용입니다.</p>
+      </section>
+
+      <!-- 구매 방법 -->
+      <section class="pl-sec" id="how-to-buy">
+        <h2><span class="k">How to Buy</span>구매 방법</h2>
+        <ol class="pl-steps">
+          <li><strong>문의 메일</strong><span><a href="mailto:contact@ghostai.co.kr">contact@ghostai.co.kr</a> 로 문의해 주세요.</span></li>
+          <li><strong>구매 안내 메일 수령</strong><span>상세 자료·이용약관·구매신청서·입금 계좌를 보내 드립니다.</span></li>
+          <li><strong>신청서 회신</strong><span>작성한 구매신청서를 메일로 회신해 주세요.</span></li>
+          <li><strong>법인 계좌 입금</strong><span>개인은 현금영수증, 사업자는 전자세금계산서를 발행합니다.</span></li>
+          <li><strong>다운로드 링크 발송</strong><span>입금 확인 후 24시간 안에 다운로드 링크를 보내 드립니다.</span></li>
+        </ol>
+      </section>
+
+      <!-- 청약철회·환불 -->
+      <section class="pl-sec" id="refund">
+        <h2><span class="k">Refund</span>청약철회·환불</h2>
+        <ul>
+          <li>구매 후 <strong>7일 이내이고 내려받기 전</strong>이면 전액 환불합니다.</li>
+          <li>내려받은 뒤에는 디지털콘텐츠의 특성상 청약철회가 제한됩니다.</li>
+          <li>제공된 내용이 안내와 다르면 <strong>공급받은 날부터 3개월 이내</strong>, 그 사실을 안 날부터 30일 이내에 전액 환불합니다.</li>
+        </ul>
+      </section>
+
+      <!-- 투자 유의 -->
+      <section class="pl-sec" id="notice">
+        <h2><span class="k">Notice</span>투자 유의</h2>
+        <div class="pl-box pl-warn">
+          <ul>
+            <li>이 상품은 투자 조언을 제공하지 않는 소프트웨어입니다.</li>
+            <li>백테스트는 과거 데이터에 따른 가상 결과로, 미래 수익을 보장하지 않으며 원금 손실이 생길 수 있습니다.</li>
+            <li>투자 판단과 그 책임은 이용자 본인에게 있습니다.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 약관 -->
+      <section class="pl-sec" id="terms">
+        <h2><span class="k">Terms</span>약관</h2>
+        <ul>
+          <li>사용권 계약은 구매 안내 메일에 첨부해 드립니다.</li>
+          <li>개인정보처리방침: <a href="https://www.ghostai.co.kr/privacy.html">https://www.ghostai.co.kr/privacy.html</a></li>
+        </ul>
+      </section>
+
+      <!-- 문의 -->
+      <section class="pl-sec" id="contact">
+        <h2><span class="k">Contact</span>문의</h2>
+        <ul>
+          <li>문의는 이메일(<a href="mailto:contact@ghostai.co.kr">contact@ghostai.co.kr</a>)로만 받습니다.</li>
+          <li>기술지원은 설치·오류·사용법에 한합니다. 투자 판단에 관한 질문에는 답변하지 않습니다.</li>
+        </ul>
+      </section>
+
+      <footer class="pl-foot">
+        <span><b>고스트에이아이 주식회사</b></span><span>대표이사 이유진</span><span>사업자등록번호 501-86-03936</span><span>통신판매업 신고 면제(직전 연도 거래 50회 미만)</span><span>경기도 용인시 기흥구 흥덕3로 60</span><span>전화/팩스 050-4142-3946(문의는 이메일로만)</span><span><a href="mailto:contact@ghostai.co.kr">contact@ghostai.co.kr</a></span>
+      </footer>
+    </div>
+  </main>
+
+  <script src="assets/js/main.js" defer></script>
+  <!-- Vercel Web Analytics -->
+  <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
