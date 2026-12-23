@@ -3,16 +3,16 @@
   "ticker": "TQQQ",
   "tqqq": {
     "label": "QQQ-signal → TQQQ-trade",
-    "asof": "2026-12-22",
-    "in_position": false,
-    "entry_price": null,
-    "entry_date": null,
-    "current_close": 52.08000183105469,
-    "pnl_pct": null,
-    "hold_days_calendar": null,
-    "hold_days_trading": null,
-    "today_action": "NEW_BUY",
-    "signal_today": "BUY",
-    "pending_fill": "next_open"
+    "asof": "2026-12-23",
+    "in_position": true,
+    "entry_price": 51.59999847412109,
+    "entry_date": "2026-12-23",
+    "current_close": 53.720001220703125,
+    "pnl_pct": 4.10853257611099,
+    "hold_days_calendar": 0,
+    "hold_days_trading": 1,
+    "today_action": "HOLD",
+    "signal_today": null,
+    "pending_fill": null
   }
 }
