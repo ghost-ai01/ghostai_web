@@ -1406,5 +1406,16 @@
     "hold_days": 4,
     "note": "TQQQ 보유 중",
     "published_at": "2026-12-30T07:38:33+09:00"
+  },
+  {
+    "date": "2026-12-30",
+    "action": "HOLD",
+    "close": 51.81999969482422,
+    "entry_date": "2026-12-23",
+    "entry_price": 51.59000015258789,
+    "pnl_pct": 0.4458219452530665,
+    "hold_days": 5,
+    "note": "TQQQ 보유 중",
+    "published_at": "2026-12-31T07:56:58+09:00"
   }
 ]
