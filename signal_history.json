@@ -1417,5 +1417,16 @@
     "hold_days": 5,
     "note": "TQQQ 보유 중",
     "published_at": "2026-12-31T07:56:58+09:00"
+  },
+  {
+    "date": "2026-12-31",
+    "action": "NEW_SELL",
+    "close": 50.04999923706055,
+    "entry_date": "2026-12-23",
+    "entry_price": 51.59000015258789,
+    "pnl_pct": -2.9850763926584145,
+    "hold_days": 6,
+    "note": "NEW_SELL",
+    "published_at": "2027-01-01T07:36:28+09:00"
   }
 ]
